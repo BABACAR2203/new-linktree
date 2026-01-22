@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mes Réalisations – Babacar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    background: #0f2027;
+    color: #ffffff;
+  }
+
+  .container {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+
+  /* Cadre vidéo au format TikTok */
+  .video {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    background: #000;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  }
+
+  /* Vidéo sans déformation */
+  .video video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* respecte la taille originale */
+    background: #000;
+  }
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Mes Réalisations</h1>
+
+        <div class="video">
+      <video src="video1.mp4" controls playsinline preload="metadata"></video>
+    </div>
+
+    <div class="video">
+      <video src="video2.MOV" controls playsinline preload="metadata"></video>
+    </div>
+       
+</body>
+</html>
